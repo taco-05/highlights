@@ -29,6 +29,13 @@
      "frankfurt",
      "hoffenheim"
     ]
+   },
+   {
+    "match": "W-B_YKFKnOM",
+    "date": "2026-11-28",
+    "teams": [
+     "frankfurt"
+    ]
    }
   ],
   "伊藤洋輝": [
@@ -278,6 +285,13 @@
     "teams": [
      "psv"
     ]
+   },
+   {
+    "match": "oGihLGeHT7U",
+    "date": "2026-11-28",
+    "teams": [
+     "psv"
+    ]
    }
   ],
   "鈴木彩艶": [
@@ -309,6 +323,14 @@
     "match": "SUSBMascFKI",
     "date": "2026-11-21",
     "teams": [
+     "astonvilla"
+    ]
+   },
+   {
+    "match": "CqGiYvTHXGE",
+    "date": "2026-11-28",
+    "teams": [
+     "ipswich",
      "astonvilla"
     ]
    }
@@ -743,6 +765,13 @@
     "teams": [
      "lehavre"
     ]
+   },
+   {
+    "match": "GF61e3dm3hI",
+    "date": "2026-11-28",
+    "teams": [
+     "lehavre"
+    ]
    }
   ],
   "関根大輝": [
@@ -859,6 +888,13 @@
     "teams": [
      "lille",
      "bayern"
+    ]
+   },
+   {
+    "match": "scszrLwIPfg",
+    "date": "2026-11-28",
+    "teams": [
+     "lille"
     ]
    }
   ]
