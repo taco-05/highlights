@@ -364,6 +364,14 @@
      "ipswich",
      "astonvilla"
     ]
+   },
+   {
+    "match": "ebM0BnyKnJ4",
+    "date": "2026-12-03",
+    "teams": [
+     "astonvilla",
+     "everton"
+    ]
    }
   ],
   "久保建英": [
@@ -519,6 +527,14 @@
     "teams": [
      "crystalpalace",
      "hull"
+    ]
+   },
+   {
+    "match": "hWB7p-151EQ",
+    "date": "2026-12-02",
+    "teams": [
+     "chelsea",
+     "crystalpalace"
     ]
    }
   ],
@@ -708,6 +724,14 @@
      "chelsea",
      "leeds"
     ]
+   },
+   {
+    "match": "r2IpjFrdmjU",
+    "date": "2026-12-02",
+    "teams": [
+     "mancity",
+     "leeds"
+    ]
    }
   ],
   "田中聡": [
@@ -774,6 +798,13 @@
    {
     "match": "seuj7K35jrE",
     "date": "2026-11-29",
+    "teams": [
+     "freiburg"
+    ]
+   },
+   {
+    "match": "Ea-CHCo8v10",
+    "date": "2026-12-02",
     "teams": [
      "freiburg"
     ]
