@@ -90,7 +90,7 @@ const NOT_HIGHLIGHT_RE = /ゴール集|プレー集|トピック|ふりかえり
 const PAIR_RE = /^\s*(.+?)\s*(?:×|✕|\s+v\s+|\s+vs\.?\s+)\s*(.+?)\s*$/i;
 const NEGATIVE_RE = /出番なし|ベンチ外|欠場|メンバー外|離脱|出場なし|不在|負傷|怪我|ケガ/;
 // 名前ではない言葉(「先発出場」「2点目」など)を名前候補から外す
-const NOT_NAME_RE = /出場|先発|途中|記録|選手|点目|得点|ゴール|アシスト|活躍|初|今季|正真正銘|圧巻|劇的|待望/;
+const NOT_NAME_RE = /出場|先発|途中|記録|選手|点目|得点|ゴール|アシスト|活躍|初|今季|正真正銘|圧巻|劇的|待望|日本人|対決/;
 
 // ---- タイトルの分解 ----
 function detectComp(text) {
@@ -123,14 +123,20 @@ function splitTitle(title) {
   const first = title.match(/【([^】]*)】/);
   const compText = title.replace(/^.*?【[^】]*】/, '') || title;
   const segments = first ? first[1].split(/[｜|]/).map((s) => s.trim()).filter(Boolean) : [];
-  let pair = null;
-  const blurb = [];
-  for (const s of segments) {
-    const p = !pair && !/ハイライト/.test(s) && s.match(PAIR_RE);
-    if (p) pair = [p[1].trim(), p[2].trim()];
-    else if (!/ハイライト/.test(s)) blurb.push(s);
-  }
+  // 「◯◯ vs ◯◯」が2つあるときは、選手どうしの対決(例:「田中碧 vs 前田大然🇯🇵日本人対決が実現 | リーズ v イプスウィッチ」)ではなく
+  // チームどうしのほうを使う(2026-12: 選手名がチーム名として表示されていた)
+  const cands = segments.map((s) => !/ハイライト/.test(s) && s.match(PAIR_RE)).map((p) => p && [p[1].trim(), p[2].trim()]);
+  let at = cands.findIndex((p) => p && !p.some(looksLikePlayer));
+  if (at < 0) at = cands.findIndex(Boolean);
+  const pair = at >= 0 ? cands[at] : null;
+  const blurb = segments.filter((s, i) => i !== at && !/ハイライト/.test(s));
   return { compText, pair, blurb: blurb.join('｜') };
+}
+// 日本人選手の名前らしいか(「🇯🇵」「対決」が付いている、登録済みの名前・名字を含む)
+function looksLikePlayer(side) {
+  if (/🇯🇵|対決/.test(side)) return true;
+  if (jpCfg.names.some((n) => side.includes(n))) return true;
+  return Object.keys(jpCfg.surnames).some((sur) => side === sur);
 }
 
 // ---- 日本人選手の名前探し ----
@@ -164,11 +170,11 @@ function findJapanese(rawText, titleForReview) {
   // 🇯🇵 が付いている未登録の名前(U-NEXTの表記)
   for (const re of [/🇯🇵\s*([一-龯々][一-龯々ァ-ヶー]{1,7}?)(?=が|は|と|、|\s|（|\(|$)/gu, /([一-龯々][一-龯々ァ-ヶー]{1,7})\s*🇯🇵/gu]) {
     for (const m of text.matchAll(re)) {
-      const n = m[1];
+      const n = jpCfg.surnames[m[1]] || m[1]; // 「坂元🇯🇵」のように名字だけのときはフルネームに
       if (NOT_NAME_RE.test(n)) continue;
       if (![...found].some((f) => f.includes(n) || n.includes(f))) {
         found.add(n);
-        review.newNameCandidates.push({ name: n, title: titleForReview, reason: '🇯🇵付き・未登録' });
+        if (!knownNames.has(n)) review.newNameCandidates.push({ name: n, title: titleForReview, reason: '🇯🇵付き・未登録' });
       }
     }
   }
