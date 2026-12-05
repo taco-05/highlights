@@ -152,6 +152,14 @@
      "manutd",
      "coventry"
     ]
+   },
+   {
+    "match": "O3tqlOYNrng",
+    "date": "2026-11-28",
+    "teams": [
+     "leeds",
+     "coventry"
+    ]
    }
   ],
   "板倉滉": [
@@ -764,6 +772,14 @@
      "tottenham",
      "ipswich"
     ]
+   },
+   {
+    "match": "cOXoI9R1JRA",
+    "date": "2026-12-05",
+    "teams": [
+     "leeds",
+     "ipswich"
+    ]
    }
   ],
   "田中碧": [
@@ -805,6 +821,22 @@
     "teams": [
      "mancity",
      "leeds"
+    ]
+   },
+   {
+    "match": "cOXoI9R1JRA",
+    "date": "2026-12-05",
+    "teams": [
+     "leeds",
+     "ipswich"
+    ]
+   },
+   {
+    "match": "O3tqlOYNrng",
+    "date": "2026-11-28",
+    "teams": [
+     "leeds",
+     "coventry"
     ]
    }
   ],
