@@ -103,6 +103,13 @@
     "teams": [
      "mainz"
     ]
+   },
+   {
+    "match": "CdAWbWKTgUw",
+    "date": "2026-12-05",
+    "teams": [
+     "mainz"
+    ]
    }
   ],
   "坂元達裕": [
@@ -136,6 +143,14 @@
     "teams": [
      "coventry",
      "ipswich"
+    ]
+   },
+   {
+    "match": "kdYnlmmyEPE",
+    "date": "2026-12-05",
+    "teams": [
+     "manutd",
+     "coventry"
     ]
    }
   ],
@@ -184,6 +199,13 @@
     "teams": [
      "gladbach"
     ]
+   },
+   {
+    "match": "tFr9cA4Vgcs",
+    "date": "2026-12-05",
+    "teams": [
+     "gladbach"
+    ]
    }
   ],
   "宇野禅斗": [
@@ -212,6 +234,13 @@
    {
     "match": "xNqfDGxIWzc",
     "date": "2026-11-27",
+    "teams": [
+     "gladbach"
+    ]
+   },
+   {
+    "match": "tFr9cA4Vgcs",
+    "date": "2026-12-05",
     "teams": [
      "gladbach"
     ]
@@ -379,6 +408,14 @@
      "astonvilla",
      "everton"
     ]
+   },
+   {
+    "match": "LJY6ixiIabg",
+    "date": "2026-12-05",
+    "teams": [
+     "astonvilla",
+     "crystalpalace"
+    ]
    }
   ],
   "久保建英": [
@@ -543,6 +580,14 @@
      "chelsea",
      "crystalpalace"
     ]
+   },
+   {
+    "match": "LJY6ixiIabg",
+    "date": "2026-12-05",
+    "teams": [
+     "astonvilla",
+     "crystalpalace"
+    ]
    }
   ],
   "橋岡大樹": [
@@ -651,6 +696,14 @@
     "match": "A11RauU-6lk",
     "date": "2026-11-29",
     "teams": [
+     "hoffenheim"
+    ]
+   },
+   {
+    "match": "GZx5O2I7LK4",
+    "date": "2026-12-05",
+    "teams": [
+     "freiburg",
      "hoffenheim"
     ]
    }
@@ -815,6 +868,14 @@
     "teams": [
      "freiburg"
     ]
+   },
+   {
+    "match": "GZx5O2I7LK4",
+    "date": "2026-12-05",
+    "teams": [
+     "freiburg",
+     "hoffenheim"
+    ]
    }
   ],
   "後藤啓介": [
@@ -844,6 +905,14 @@
     "date": "2026-11-29",
     "teams": [
      "freiburg"
+    ]
+   },
+   {
+    "match": "GZx5O2I7LK4",
+    "date": "2026-12-05",
+    "teams": [
+     "freiburg",
+     "hoffenheim"
     ]
    }
   ],
@@ -929,6 +998,14 @@
     "teams": [
      "freiburg",
      "bayern"
+    ]
+   },
+   {
+    "match": "GZx5O2I7LK4",
+    "date": "2026-12-05",
+    "teams": [
+     "freiburg",
+     "hoffenheim"
     ]
    }
   ],
@@ -1021,6 +1098,13 @@
    {
     "match": "scszrLwIPfg",
     "date": "2026-11-28",
+    "teams": [
+     "lille"
+    ]
+   },
+   {
+    "match": "7ZLWodNPbls",
+    "date": "2026-12-05",
     "teams": [
      "lille"
     ]
