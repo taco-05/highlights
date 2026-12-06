@@ -1,0 +1,32 @@
+# 30分ごとに自動更新(update.yml)を起こす係。
+# GitHubの予約(schedule)は混雑すると大きく間引かれる(2026-11-06から1日1〜4回まで減った)ので、
+# この係が「約30分待つ → 自動更新を始める → 次の係を呼ぶ」をくり返して、予約に頼らず30分ごとに更新する。
+# つながりが切れても(GitHubの障害など)、下の予約が動いたときに自然に再開する。
+# 同時に動く係は1つだけ(concurrency)。待っている係が重なっても、古いほうは取り消されて1本にまとまる。
+name: tick
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '41 * * * *'
+
+permissions:
+  actions: write # 自動更新と次の係を起こすため
+
+concurrency:
+  group: tick
+  cancel-in-progress: false
+
+jobs:
+  tick:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - name: 約30分待つ(更新そのものに1〜2分かかるので、少し短めに)
+        run: sleep 1680
+      - name: 自動更新を始めて、次の係を呼ぶ
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh workflow run update.yml -R "$GITHUB_REPOSITORY"
+          gh workflow run tick.yml -R "$GITHUB_REPOSITORY"
