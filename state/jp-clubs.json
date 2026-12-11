@@ -482,6 +482,13 @@
     "teams": [
      "sociedad"
     ]
+   },
+   {
+    "match": "nDFZ8Ap9jhg",
+    "date": "2026-12-10",
+    "teams": [
+     "sociedad"
+    ]
    }
   ],
   "小杉啓太": [
@@ -1135,6 +1142,14 @@
     "teams": [
      "stvv"
     ]
+   },
+   {
+    "match": "bLCUbWHBvCM",
+    "date": "2026-12-10",
+    "teams": [
+     "stvv",
+     "ajax"
+    ]
    }
   ],
   "佐藤龍之介": [
@@ -1174,6 +1189,16 @@
     "date": "2026-12-05",
     "teams": [
      "lille"
+    ]
+   }
+  ],
+  "小久保玲央ブライアン": [
+   {
+    "match": "bLCUbWHBvCM",
+    "date": "2026-12-10",
+    "teams": [
+     "stvv",
+     "ajax"
     ]
    }
   ]
