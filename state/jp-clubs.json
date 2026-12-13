@@ -125,6 +125,14 @@
     "teams": [
      "mainz"
     ]
+   },
+   {
+    "match": "6yFXCw5MEOo",
+    "date": "2026-12-13",
+    "teams": [
+     "mainz",
+     "freiburg"
+    ]
    }
   ],
   "坂元達裕": [
@@ -996,6 +1004,14 @@
      "freiburg",
      "hoffenheim"
     ]
+   },
+   {
+    "match": "6yFXCw5MEOo",
+    "date": "2026-12-13",
+    "teams": [
+     "mainz",
+     "freiburg"
+    ]
    }
   ],
   "後藤啓介": [
@@ -1033,6 +1049,14 @@
     "teams": [
      "freiburg",
      "hoffenheim"
+    ]
+   },
+   {
+    "match": "6yFXCw5MEOo",
+    "date": "2026-12-13",
+    "teams": [
+     "mainz",
+     "freiburg"
     ]
    }
   ],
@@ -1147,6 +1171,14 @@
     "teams": [
      "freiburg",
      "hoffenheim"
+    ]
+   },
+   {
+    "match": "6yFXCw5MEOo",
+    "date": "2026-12-13",
+    "teams": [
+     "mainz",
+     "freiburg"
     ]
    }
   ],
@@ -1268,6 +1300,13 @@
    {
     "match": "7ZLWodNPbls",
     "date": "2026-12-05",
+    "teams": [
+     "lille"
+    ]
+   },
+   {
+    "match": "b7eeXRlpGnQ",
+    "date": "2026-12-13",
     "teams": [
      "lille"
     ]
