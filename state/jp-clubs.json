@@ -851,6 +851,14 @@
     "teams": [
      "genk"
     ]
+   },
+   {
+    "match": "Jhhb6NNdfQ8",
+    "date": "2026-12-19",
+    "teams": [
+     "charleroi",
+     "genk"
+    ]
    }
   ],
   "横山歩夢": [
@@ -872,6 +880,14 @@
     "match": "Dwj7kiI8Xi4",
     "date": "2026-12-11",
     "teams": [
+     "genk"
+    ]
+   },
+   {
+    "match": "Jhhb6NNdfQ8",
+    "date": "2026-12-19",
+    "teams": [
+     "charleroi",
      "genk"
     ]
    }
@@ -1468,6 +1484,16 @@
     "teams": [
      "stvv",
      "ajax"
+    ]
+   }
+  ],
+  "名和田我空": [
+   {
+    "match": "Jhhb6NNdfQ8",
+    "date": "2026-12-19",
+    "teams": [
+     "charleroi",
+     "genk"
     ]
    }
   ]
