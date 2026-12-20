@@ -1178,6 +1178,13 @@
      "mainz",
      "freiburg"
     ]
+   },
+   {
+    "match": "5PD_rjO-F5k",
+    "date": "2026-12-20",
+    "teams": [
+     "freiburg"
+    ]
    }
   ],
   "後藤啓介": [
@@ -1222,6 +1229,13 @@
     "date": "2026-12-13",
     "teams": [
      "mainz",
+     "freiburg"
+    ]
+   },
+   {
+    "match": "5PD_rjO-F5k",
+    "date": "2026-12-20",
+    "teams": [
      "freiburg"
     ]
    }
@@ -1308,6 +1322,13 @@
    {
     "match": "F2WpSa7K09s",
     "date": "2026-12-12",
+    "teams": [
+     "cagliari"
+    ]
+   },
+   {
+    "match": "VzAtwnvVLQQ",
+    "date": "2026-12-20",
     "teams": [
      "cagliari"
     ]
@@ -1428,6 +1449,13 @@
     "teams": [
      "stvv",
      "ajax"
+    ]
+   },
+   {
+    "match": "A7o8k6jYo7w",
+    "date": "2026-12-20",
+    "teams": [
+     "stvv"
     ]
    }
   ],
