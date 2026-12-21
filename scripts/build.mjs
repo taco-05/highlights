@@ -69,7 +69,7 @@ const COMPS = [
   { re: /コパ・デル・レイ/, id: 'copadelrey', label: 'コパ・デル・レイ', short: '国王杯', group: 'laliga' },
   { re: /スーペルコパ/, id: 'supercopa', label: 'スーペルコパ', short: 'スーペルコパ', group: 'laliga' },
   { re: /DFBポカール/, id: 'dfbpokal', label: 'DFBポカール', short: 'DFB杯', group: 'bundesliga' },
-  { re: /クープ・ドゥ・フランス/, id: 'cdf', label: 'クープ・ドゥ・フランス', short: 'フランス杯', group: 'ligue1' },
+  { re: /クープ・ドゥ・フランス|フランス・?カップ/, id: 'cdf', label: 'クープ・ドゥ・フランス', short: 'フランス杯', group: 'ligue1' },
   { re: /コッパ・イタリア/, id: 'coppa', label: 'コッパ・イタリア', short: 'イタリア杯', group: 'seriea' },
   { re: /KNVB/, id: 'knvb', label: 'KNVBカップ', short: 'KNVB杯', group: 'eredivisie' },
   { re: /コミュニティ・シールド/, id: 'shield', label: 'コミュニティ・シールド', short: 'シールド', group: 'premier' },
@@ -122,7 +122,13 @@ function detectRound(compText) {
 function splitTitle(title) {
   const first = title.match(/【([^】]*)】/);
   const compText = title.replace(/^.*?【[^】]*】/, '') || title;
-  const segments = first ? first[1].split(/[｜|]/).map((s) => s.trim()).filter(Boolean) : [];
+  const segments = (first ? first[1].split(/[｜|]/).map((s) => s.trim()).filter(Boolean) : [])
+    // 一言コメントが区切りなしで対戦カードの前に付いているときは切り離す(「◯◯が…！ヴァランシエンヌ×リール」)。
+    // 付いたままだと、コメント(結果が分かることがある)がチーム名として画面に出てしまう
+    .flatMap((s) => {
+      const m = s.match(/^(.*[！!？?。])\s*(.+)$/);
+      return m && PAIR_RE.test(m[2]) ? [m[1], m[2]] : [s];
+    });
   // 「◯◯ vs ◯◯」が2つあるときは、選手どうしの対決(例:「田中碧 vs 前田大然🇯🇵日本人対決が実現 | リーズ v イプスウィッチ」)ではなく
   // チームどうしのほうを使う(2026-12: 選手名がチーム名として表示されていた)
   const cands = segments.map((s) => !/ハイライト/.test(s) && s.match(PAIR_RE)).map((p) => p && [p[1].trim(), p[2].trim()]);
