@@ -52,6 +52,8 @@ const COMPS = [
   { re: /ルヴァンカップ/, id: 'levain', label: 'ルヴァンカップ', short: 'ルヴァン', group: 'j1', j1Only: true },
   { re: /天皇杯/, id: 'emperor', label: '天皇杯', short: '天皇杯', group: 'j1', j1Only: true },
   { re: /UEFAスーパーカップ/, id: 'uefasuper', label: 'UEFAスーパーカップ', short: 'スーパー杯', group: 'other' },
+  // 1年で終わる大会なので、年の書き方は「2026-27」ではなく「2026」
+  { re: /インターコンチネンタル・?カップ/, id: 'intercontinental', label: 'FIFAインターコンチネンタルカップ', short: 'インターコンチ', group: 'other', singleYear: true },
   { re: /チャンピオンズリーグ/, id: 'cl', label: 'チャンピオンズリーグ', short: 'CL', group: 'cl' },
   { re: /ヨーロッパリーグ/, id: 'el', label: 'ヨーロッパリーグ', short: 'EL', group: 'el' },
   { re: /カンファレンスリーグ/, id: 'ecl', label: 'カンファレンスリーグ', short: 'ECL', group: 'other' },
@@ -236,8 +238,9 @@ for (const v of videos.values()) {
   const comp = detectCompFromEnd(compText) || detectComp(compText) || detectComp(v.title);
   if (!comp || comp.skip) continue;
   // 「2026-27」などのシーズン表記で古い動画を除く(国内カップ戦は表記が違うことがあるので見ない。代表戦は年の表記)
-  if (comp.national ? !nationalYearOk(v.title) : !comp.j1Only && !SEASON_RE.test(v.title)) continue;
-  const round = detectRound(compText);
+  if (comp.singleYear ? !NATIONAL_YEAR_RE.test(v.title) : comp.national ? !nationalYearOk(v.title) : !comp.j1Only && !SEASON_RE.test(v.title)) continue;
+  // 「【PSG×◯◯｜決勝 ハイライト】」のように、ラウンドが【】の中の「ハイライト」の前に書かれていることもある
+  const round = detectRound(compText) || detectRound((v.title.match(/[｜|]([^｜|】]*)ハイライト】/) || [])[1] || '');
   const isHighlight = /ハイライト/.test(v.title) && !NOT_HIGHLIGHT_RE.test(v.title);
   if (isHighlight && pair && comp.national) {
     const youth = v.title.match(YOUTH_RE);
