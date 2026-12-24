@@ -452,14 +452,6 @@
     ]
    },
    {
-    "match": "OmVaMytXBfo",
-    "date": "2026-10-25",
-    "teams": [
-     "psv",
-     "feyenoord"
-    ]
-   },
-   {
     "match": "BnxcLCJUamY",
     "date": "2026-11-08",
     "teams": [
@@ -764,14 +756,6 @@
     ]
    },
    {
-    "match": "DFSCzmLqiRU",
-    "date": "2026-10-25",
-    "teams": [
-     "crystalpalace",
-     "newcastle"
-    ]
-   },
-   {
     "match": "17WgReA5KcY",
     "date": "2026-11-08",
     "teams": [
@@ -846,13 +830,6 @@
     ]
    },
    {
-    "match": "lFgAabUEav4",
-    "date": "2026-10-25",
-    "teams": [
-     "genk"
-    ]
-   },
-   {
     "match": "ASCXAx9hJTQ",
     "date": "2026-11-08",
     "teams": [
@@ -900,13 +877,6 @@
     ]
    },
    {
-    "match": "lFgAabUEav4",
-    "date": "2026-10-25",
-    "teams": [
-     "genk"
-    ]
-   },
-   {
     "match": "Dwj7kiI8Xi4",
     "date": "2026-12-11",
     "teams": [
@@ -933,13 +903,6 @@
    {
     "match": "dWrAhMs85cA",
     "date": "2026-10-29",
-    "teams": [
-     "hoffenheim"
-    ]
-   },
-   {
-    "match": "igSNAW9Y_Pg",
-    "date": "2026-10-25",
     "teams": [
      "hoffenheim"
     ]
@@ -999,14 +962,6 @@
      "hull",
      "ipswich"
     ]
-   },
-   {
-    "match": "R_JSW8yvxP8",
-    "date": "2026-10-25",
-    "teams": [
-     "hull",
-     "brentford"
-    ]
    }
   ],
   "前田大然": [
@@ -1057,14 +1012,6 @@
     "date": "2026-10-31",
     "teams": [
      "bournemouth",
-     "leeds"
-    ]
-   },
-   {
-    "match": "LKfiSjlYOJQ",
-    "date": "2026-10-25",
-    "teams": [
-     "sunderland",
      "leeds"
     ]
    },
@@ -1155,14 +1102,6 @@
     "date": "2026-10-31",
     "teams": [
      "freiburg"
-    ]
-   },
-   {
-    "match": "BGzIsrB3SI4",
-    "date": "2026-10-25",
-    "teams": [
-     "freiburg",
-     "bayern"
     ]
    },
    {
@@ -1287,13 +1226,6 @@
     ]
    },
    {
-    "match": "Rw0Z9v_3ApQ",
-    "date": "2026-10-25",
-    "teams": [
-     "lehavre"
-    ]
-   },
-   {
     "match": "d9O3wO_HS3Q",
     "date": "2026-11-20",
     "teams": [
@@ -1315,13 +1247,6 @@
     "teams": [
      "lehavre",
      "psg"
-    ]
-   },
-   {
-    "match": "Rw0Z9v_3ApQ",
-    "date": "2026-10-25",
-    "teams": [
-     "lehavre"
     ]
    },
    {
@@ -1382,14 +1307,6 @@
   ],
   "山本理仁": [
    {
-    "match": "BGzIsrB3SI4",
-    "date": "2026-10-25",
-    "teams": [
-     "freiburg",
-     "bayern"
-    ]
-   },
-   {
     "match": "GZx5O2I7LK4",
     "date": "2026-12-05",
     "teams": [
@@ -1407,13 +1324,6 @@
    }
   ],
   "水多海斗": [
-   {
-    "match": "Rw0Z9v_3ApQ",
-    "date": "2026-10-25",
-    "teams": [
-     "lehavre"
-    ]
-   },
    {
     "match": "vrPci-d2fPM",
     "date": "2026-11-08",
@@ -1440,25 +1350,6 @@
     "date": "2026-12-12",
     "teams": [
      "lehavre"
-    ]
-   }
-  ],
-  "谷口彰悟": [
-   {
-    "match": "8e8cLb7i5ZU",
-    "date": "2026-10-25",
-    "teams": [
-     "stvv"
-    ]
-   }
-  ],
-  "渡辺剛": [
-   {
-    "match": "OmVaMytXBfo",
-    "date": "2026-10-25",
-    "teams": [
-     "psv",
-     "feyenoord"
     ]
    }
   ],
