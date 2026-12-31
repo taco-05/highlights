@@ -9,13 +9,6 @@
     ]
    },
    {
-    "match": "uQeDeblrDeE",
-    "date": "2026-11-01",
-    "teams": [
-     "frankfurt"
-    ]
-   },
-   {
     "match": "qC5yHGpviyI",
     "date": "2026-11-21",
     "teams": [
@@ -292,13 +285,6 @@
     ]
    },
    {
-    "match": "v_iuwE5hNE0",
-    "date": "2026-11-01",
-    "teams": [
-     "monaco"
-    ]
-   },
-   {
     "match": "tu7Ti1snW-M",
     "date": "2026-11-08",
     "teams": [
@@ -348,13 +334,6 @@
     "date": "2026-11-05",
     "teams": [
      "sociedad",
-     "lyon"
-    ]
-   },
-   {
-    "match": "n7NHwyBRxP8",
-    "date": "2026-11-01",
-    "teams": [
      "lyon"
     ]
    },
@@ -510,16 +489,17 @@
      "astonvilla",
      "leeds"
     ]
+   },
+   {
+    "match": "4HvMSH9sdl0",
+    "date": "2026-12-31",
+    "teams": [
+     "astonvilla",
+     "liverpool"
+    ]
    }
   ],
   "久保建英": [
-   {
-    "match": "d1EnF1WRyIA",
-    "date": "2026-11-01",
-    "teams": [
-     "sociedad"
-    ]
-   },
    {
     "match": "HZfGxu39vuE",
     "date": "2026-11-08",
@@ -587,13 +567,6 @@
   ],
   "小杉啓太": [
    {
-    "match": "uQeDeblrDeE",
-    "date": "2026-11-01",
-    "teams": [
-     "frankfurt"
-    ]
-   },
-   {
     "match": "qC5yHGpviyI",
     "date": "2026-11-21",
     "teams": [
@@ -609,23 +582,7 @@
     ]
    }
   ],
-  "高井幸大": [
-   {
-    "match": "3XK5JH9vhA8",
-    "date": "2026-11-01",
-    "teams": [
-     "stvv"
-    ]
-   }
-  ],
   "石渡ネルソン": [
-   {
-    "match": "3XK5JH9vhA8",
-    "date": "2026-11-01",
-    "teams": [
-     "stvv"
-    ]
-   },
    {
     "match": "U7Q9NVqYRRE",
     "date": "2026-11-08",
@@ -901,6 +858,14 @@
     "teams": [
      "ipswich",
      "brentford"
+    ]
+   },
+   {
+    "match": "2TcglCtfxAg",
+    "date": "2026-12-31",
+    "teams": [
+     "ipswich",
+     "chelsea"
     ]
    }
   ],
